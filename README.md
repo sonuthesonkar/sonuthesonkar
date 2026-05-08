@@ -19,8 +19,12 @@ My work spans the entire stack—from **PCIe Gen6** and **high-speed interconnec
 ---
 
 ### Current Focus & Research (Applied R&D)
-- **ALP (अल्प) - Adaptive Little Language Protocol**: Architecting a unified symbolic communication framework for AI-native 6G and Non-Terrestrial Networks (NTN).
-- **NTN Sustainability Control**: Developing an AI-native distributed control layer designed for 6G Sustainability, using NTN.
+- **ALP (अल्प) - Adaptive Little Language Protocol**: Architecting a new AI-embedded unified intent-centric symbolic communication framework for Non-Terrestrial Networks (NTN), and 6G.
+    - [View the simulation prototype](https://github.com/sonuthesonkar/alp-6g-ntn)
+    - [Read the technical article on Medium](https://medium.com/@sonusonkar_96707/alp-अल्प-adaptive-little-language-protocol-16697c68d02f)
+- **NTN Sustainability Control**: Developing a new TinyML-enabled distributed control layer for 6G Sustainability, using NTN.
+    - [View the containerized prototype](https://github.com/sonuthesonkar/ntn-sustainability-control)
+    - [Read the technical article on Medium](https://medium.com/@sonusonkar_96707/ntn-the-missing-control-layer-in-6g-sustainability-726fb4c23756)
 
 ### Tech Stack & Expertise
 - **Languages:** Python, C++, C#, Java
