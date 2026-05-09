@@ -8,13 +8,13 @@
 
 ### Principal Distributed Systems Architect | AI-Integrated Infrastructure
 
-<img align="right" hspace="20" src="https://github-readme-stats.shion.dev/api/top-langs/?username=sonuthesonkar&hide_title=true&layout=compact" />
+<img align="right" hspace="20" src="https://sonuthesonkar-github-readme-stats.vercel.app/api/top-langs/?username=sonuthesonkar&hide_title=true&layout=compact" />
 
 I am a Senior Applied Researcher with 25+ years of experience specialized in building and stabilizing complex, distributed platforms.
 
 My work spans the entire stack—from **PCIe Gen6** and **high-speed interconnects** to **5G/6G wireless systems** and large-scale **DevOps automation**. 
 
-<a href="https://github-readme-stats.shion.dev/">(Thanks to Shion's Mirror for the github stats api)</a><br clear="both">
+<a href="https://github.com/anuraghazra/github-readme-stats/">(Thanks to Anurag Hazra for the github stats api)</a><br clear="both">
 
 ---
 
